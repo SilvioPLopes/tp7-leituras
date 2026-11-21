@@ -1,4 +1,4 @@
-// Integrante: Silvio Lopes — TP7: App de Organização de Leituras.
+// Integrante: Silvio Lopes e João Pedro Cordoba Rodrigues — TP7: App de Organização de Leituras.
 import 'package:flutter/material.dart';
 
 import '../models/livro.dart';
