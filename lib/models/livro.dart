@@ -1,4 +1,4 @@
-// Integrante: Silvio Lopes — TP7: App de Organização de Leituras.
+// Integrantes: Silvio Lopes e João Pedro Cordoba Rodrigues — TP7: App de Organização de Leituras.
 enum StatusLeitura {
   queroLer('quero_ler', 'Quero ler'),
   lendo('lendo', 'Lendo'),
